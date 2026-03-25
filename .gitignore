@@ -1,0 +1,24 @@
+# Ignore files that should not be committed to version control.
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.venv-paper-push/
+literature-tool/
+
+# Local state and config
+.literature_tool_state
+config.py
+
+# input files
+science_background.md
+
+# Output files
+extracted_keywords.json
+filtered_papers.json
+paper_report*
+paper_sources.md

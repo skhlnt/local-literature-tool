@@ -1,0 +1,18 @@
+{
+  "research_interests": "在此用自然语言描述你的研究方向和兴趣。\n\nI'm interested in machine learning methods applied to biological data, specifically multi-omics single-cell data or microbial community data. \nFor the machine learning perspective, I like these simple but rich ideas that give you new intuitions, create new learning tasks, overcomes interpretability barriers, or inspired by the real world physics. I also follow newest methods such as graph neural networks, transformers, or flow-matching. For the biology, I focus on understanding, predicting and even engineering gene regulatory networks. I will work from a data science and pharmaceutical perspective in developing small nucleic acid drugs; I might as well work on other AI for drugs problems.",
+  "authors": [
+    "Kaiming He",
+    "Daifeng Wang",
+    "Lingchong You",
+    "Jure Leskovec",
+    "Bo Wang",
+    "Sergei Ovchinnikov",
+    "Ziv Bar-Joseph",
+    "Brendan Frey",
+    "Marinka Zitnik",
+    "Bradley Pentelute",
+    "Tong Wang",
+    "Sergei Maslov"
+  ],
+  "timestamp": "2026-03-06T07:59:41.640261"
+}
